@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'">
+<title>FrameWise</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="shell">
+  <aside class="rail">
+    <div class="brand"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 17h3V9H3zM8 17h3V5H8zM13 17h3v-6h-3zM18 17h3V7h-3z"/></svg><span>FrameWise</span></div>
+    <button class="game-switch" id="gameSwitch" aria-haspopup="dialog"><span class="game-dot" id="gameDot"></span><span class="game-text"><span class="game-name" id="gameName">Looking for a game</span><span class="game-meta" id="gameMeta">Starting sensors</span></span><svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m8 10 4 4 4-4"/></svg></button>
+    <nav id="nav" aria-label="Views"></nav>
+    <div class="rail-foot" id="railFoot"></div>
+  </aside>
+  <main id="main" tabindex="-1">
+    <section class="view" id="view-overview"></section>
+    <section class="view" id="view-issues" hidden></section>
+    <section class="view" id="view-settings" hidden></section>
+    <section class="view" id="view-hardware" hidden></section>
+    <section class="view view-chat" id="view-agent" hidden></section>
+    <section class="view" id="view-history" hidden></section>
+  </main>
+</div>
+<dialog id="dialog"></dialog>
+<div id="toasts" role="status" aria-live="polite"></div>
+<div id="tip" hidden></div>
+<script src="lib.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="agent.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
